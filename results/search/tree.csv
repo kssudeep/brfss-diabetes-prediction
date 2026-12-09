@@ -1,0 +1,7 @@
+params,roc_auc_mean,roc_auc_sd,pr_auc_mean,train_roc_auc_mean,fit_time_s,rank
+"{""max_depth"": 10, ""min_samples_leaf"": 200}",0.8112,0.0009,0.3901,0.8213,0.9274,1
+"{""max_depth"": 14, ""min_samples_leaf"": 200}",0.8098,0.0005,0.3907,0.8265,1.0395,2
+"{""max_depth"": 10, ""min_samples_leaf"": 50}",0.8092,0.0009,0.3886,0.8256,0.9658,3
+"{""max_depth"": 6, ""min_samples_leaf"": 200}",0.8031,0.0018,0.3664,0.8053,1.0084,4
+"{""max_depth"": 6, ""min_samples_leaf"": 50}",0.8031,0.0016,0.3664,0.8053,1.0458,5
+"{""max_depth"": 14, ""min_samples_leaf"": 50}",0.7984,0.0008,0.3792,0.8426,1.1573,6

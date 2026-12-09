@@ -1,0 +1,12 @@
+{
+  "source_file": "LLCP2023.XPT",
+  "rows_raw": 433323,
+  "rows_dropped_no_target": 984,
+  "rows_clean": 432339,
+  "n_model_features": 19,
+  "skipped_variables": [],
+  "diabetes_prevalence_unweighted_pct": 13.83,
+  "diabetes_prevalence_weighted_pct": 12.07,
+  "prediabetes_pct_unweighted": 2.45,
+  "rows_complete_on_all_features": 261494
+}

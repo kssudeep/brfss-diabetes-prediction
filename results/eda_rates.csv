@@ -1,0 +1,55 @@
+variable,level,n,rate_pct,figure,n_diabetes,rate_weighted_pct
+outcome,No diabetes,361959,83.72,fig1,,
+outcome,Prediabetes,10594,2.45,fig1,,
+outcome,Diabetes,59786,13.83,fig1,,
+Age,18–24,26194,1.16,fig2,305.0,1.38
+Age,25–29,21206,1.69,fig2,359.0,1.88
+Age,30–34,24759,2.58,fig2,640.0,2.81
+Age,35–39,27100,4.25,fig2,1152.0,4.75
+Age,40–44,28410,6.31,fig2,1792.0,6.63
+Age,45–49,27019,9.89,fig2,2673.0,10.75
+Age,50–54,31230,13.38,fig2,4178.0,14.23
+Age,55–59,34172,16.68,fig2,5699.0,18.14
+Age,60–64,41917,18.58,fig2,7790.0,20.43
+Age,65–69,46009,20.33,fig2,9352.0,22.07
+Age,70–74,43472,21.9,fig2,9520.0,24.73
+Age,75–79,34483,23.05,fig2,7948.0,25.68
+Age,80+,38785,19.23,fig2,7457.0,22.5
+Body mass index,<18.5,6746,5.31,fig2,358.0,4.54
+Body mass index,18.5–25,116318,6.84,fig2,7955.0,6.15
+Body mass index,25–30,139409,12.49,fig2,17406.0,11.06
+Body mass index,30–35,76107,19.22,fig2,14624.0,16.75
+Body mass index,35–40,31971,24.82,fig2,7935.0,21.66
+Body mass index,40+,21568,29.08,fig2,6273.0,26.04
+Household income,<15,19104,21.95,fig2,4193.0,18.72
+Household income,15–25,30990,21.57,fig2,6683.0,18.84
+Household income,25–35,38447,18.41,fig2,7077.0,15.69
+Household income,35–50,47431,15.99,fig2,7582.0,13.75
+Household income,50–100,106934,12.76,fig2,13646.0,10.87
+Household income,100–200,76574,9.08,fig2,6956.0,8.27
+Household income,200+,26744,6.22,fig2,1663.0,6.55
+Self-rated general health,Excellent,63318,3.12,fig2,1978.0,2.63
+Self-rated general health,Very good,141924,7.35,fig2,10436.0,6.3
+Self-rated general health,Good,143845,16.03,fig2,23065.0,13.1
+Self-rated general health,Fair,61750,27.33,fig2,16878.0,24.97
+Self-rated general health,Poor,20280,35.52,fig2,7203.0,34.97
+High blood pressure,with,175872,24.9,fig3,43787.0,25.03
+High blood pressure,without,254748,6.18,fig3,15751.0,5.26
+High cholesterol,with,158647,22.94,fig3,36386.0,22.87
+High cholesterol,without,219032,9.22,fig3,20189.0,8.05
+Coronary heart disease,with,23409,34.44,fig3,8062.0,35.53
+Coronary heart disease,without,404962,12.49,fig3,50561.0,10.93
+Stroke,with,18299,31.62,fig3,5786.0,32.58
+Stroke,without,412820,13.02,fig3,53733.0,11.33
+Difficulty walking,with,66796,30.76,fig3,20546.0,31.09
+Difficulty walking,without,347870,10.62,fig3,36959.0,9.21
+No leisure-time activity,with,106542,22.43,fig3,23899.0,19.36
+No leisure-time activity,without,324601,10.98,fig3,35644.0,9.66
+Former or current smoker,with,157973,16.39,fig3,25887.0,15.22
+Former or current smoker,without,251487,12.33,fig3,31007.0,10.61
+Heavy drinking,with,23684,6.02,fig3,1426.0,5.84
+Heavy drinking,without,376055,14.46,fig3,54395.0,12.67
+Couldn't afford a doctor,with,37001,13.35,fig3,4939.0,11.65
+Couldn't afford a doctor,without,393869,13.87,fig3,54634.0,12.13
+No health insurance,with,22594,7.45,fig3,1683.0,6.89
+No health insurance,without,391287,14.24,fig3,55724.0,12.65

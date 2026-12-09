@@ -1,0 +1,7 @@
+model,label,roc_auc_mean,roc_auc_sd,pr_auc_mean,pr_auc_sd,recall_mean,recall_sd,precision_mean,precision_sd,f1_mean,f1_sd,balanced_accuracy_mean,balanced_accuracy_sd,train_roc_auc_mean,fit_time_s_mean,best_params
+baseline,Majority class,0.5,0.0,0.1383,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.7807,{}
+logreg,Logistic regression,0.821,0.0011,0.4044,0.0028,0.7786,0.0052,0.3022,0.0009,0.4354,0.0014,0.745,0.0019,0.8213,2.2983,"{""C"": 1.0}"
+tree,Decision tree,0.8112,0.001,0.3901,0.0026,0.7926,0.0036,0.2861,0.0025,0.4204,0.0027,0.7376,0.0022,0.8213,0.9274,"{""max_depth"": 10, ""min_samples_leaf"": 200}"
+forest,Random forest,0.8216,0.0016,0.4107,0.0041,0.7881,0.0063,0.2996,0.0013,0.4342,0.0021,0.7462,0.0027,0.8494,2.7506,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 20}"
+hgb,Gradient boosting,0.8251,0.0013,0.4157,0.0032,0.8031,0.0081,0.2978,0.0009,0.4344,0.0021,0.7496,0.0031,0.8298,5.3155,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15}"
+mlp,Neural network (MLP),0.8234,0.0017,0.4117,0.003,0.7992,0.0142,0.2981,0.0059,0.4342,0.0046,0.7485,0.002,0.8283,7.6125,"{""alpha"": 0.01, ""hidden_layer_sizes"": [32]}"

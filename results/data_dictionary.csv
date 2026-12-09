@@ -1,0 +1,24 @@
+column,source,kind,description,missing_pct
+diabetes,DIABETE4,target,"Ever told by a doctor they have diabetes (1) vs not, incl. prediabetes and pregnancy-only (0)",0.0
+diabetes_3class,DIABETE4,target_alt,"0 no diabetes, 1 prediabetes, 2 diabetes (optional extension)",0.0
+bmi,_BMI5,numeric,Body mass index (computed by CDC from self-reported height and weight),9.3
+high_bp,_RFHYPE6,binary,Ever told high blood pressure by a health professional,0.4
+high_chol,_RFCHOL3,binary,Ever told high cholesterol (among those ever checked),12.64
+chol_check_5yr,CHOLCHK3,binary,Cholesterol checked within the past 5 years,6.06
+smoking,_SMOKER3,ordinal,"Smoking status: 0 never, 1 former, 2 current",5.29
+phys_active,_TOTINDA,binary,Any leisure-time physical activity in the past 30 days,0.28
+heavy_drinker,_RFDRHV8,binary,"Heavy drinking (men >14, women >7 drinks/week)",7.54
+heart_disease,CVDCRHD4,binary,Ever told coronary heart disease or angina,0.92
+stroke,CVDSTRK3,binary,Ever told had a stroke,0.28
+diff_walk,DIFFWALK,binary,Serious difficulty walking or climbing stairs,4.09
+gen_health,GENHLTH,ordinal,Self-rated health: 1 excellent ... 5 poor,0.28
+phys_hlth_days,PHYSHLTH,numeric,Days of poor physical health in the past 30,2.47
+ment_hlth_days,MENTHLTH,numeric,Days of poor mental health in the past 30,1.85
+age_group,_AGEG5YR,ordinal,Age group: 1 = 18-24 ... 13 = 80+,1.75
+female,_SEX,binary,"Sex: 1 female, 0 male",0.0
+income,_INCOMG1,ordinal,Household income: 1 <$15k ... 7 >=$200k,19.92
+education,_EDUCAG,ordinal,"Education: 1 no HS diploma, 2 HS, 3 some college, 4 college graduate",0.51
+has_insurance,PRIMINS1,binary,Has any health coverage,4.27
+cost_barrier,MEDCOST1,binary,Could not see a doctor in the past year because of cost,0.34
+race_eth,_RACEGR3,subgroup,"Race/ethnicity: 1 White, 2 Black, 3 Other, 4 Multiracial (all non-Hispanic), 5 Hispanic",2.17
+survey_weight,_LLCPWT,weight,CDC final survey weight,0.0

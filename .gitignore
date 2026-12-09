@@ -1,0 +1,15 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# CDC data: public, too large for GitHub (1.2 GB). Download it into data/raw/ (see the src/01 docstring).
+data/raw/*
+!data/raw/.gitkeep
+# Rebuilt by the scripts
+data/processed/
+results/models/
+results/*.parquet
+results/logs/

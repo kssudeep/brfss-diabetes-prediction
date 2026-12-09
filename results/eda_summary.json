@@ -1,0 +1,40 @@
+{
+  "n": 432339,
+  "diabetes_pct": 13.83,
+  "diabetes_weighted_pct": 12.07,
+  "prediabetes_pct": 2.45,
+  "age_18_24_pct": 1.2,
+  "age_max_band": "75–79",
+  "age_max_pct": 23.0,
+  "bmi_healthy_pct": 6.8,
+  "bmi_40_pct": 29.1,
+  "income_lowest_pct": 21.9,
+  "income_highest_pct": 6.2,
+  "health_excellent_pct": 3.1,
+  "health_poor_pct": 35.5,
+  "high_bp_with_without": [
+    24.9,
+    6.2
+  ],
+  "lower_with_factor": [
+    "Couldn't afford a doctor",
+    "Heavy drinking",
+    "No health insurance"
+  ],
+  "strongest_r": [
+    "high_bp",
+    0.266
+  ],
+  "max_pair_r": [
+    [
+      "gen_health",
+      "phys_hlth_days"
+    ],
+    0.438
+  ],
+  "most_missing": [
+    "income",
+    19.9
+  ],
+  "complete_case_pct": 60.5
+}

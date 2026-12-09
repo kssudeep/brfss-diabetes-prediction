@@ -1,0 +1,17 @@
+model,rule,threshold
+logreg,default,0.5
+logreg,recall_target,0.41862832231855535
+logreg,max_f1,0.6371264967785152
+tree,default,0.5
+tree,recall_target,0.43136851510285307
+tree,max_f1,0.6399234130572792
+forest,default,0.5
+forest,recall_target,0.4317902793126325
+forest,max_f1,0.616771167290053
+hgb,default,0.5
+hgb,recall_target,0.4414937944619795
+hgb,max_f1,0.6300903369065035
+mlp,default,0.5
+mlp,recall_target,0.43546518418916924
+mlp,max_f1,0.6410440255810006
+baseline,default,0.5
