@@ -1,0 +1,128 @@
+{
+  "top_features_best": [
+    [
+      "Age group",
+      0.0441
+    ],
+    [
+      "Self-rated general health",
+      0.0381
+    ],
+    [
+      "Body mass index",
+      0.0221
+    ],
+    [
+      "High blood pressure",
+      0.0205
+    ],
+    [
+      "High cholesterol",
+      0.0098
+    ]
+  ],
+  "top_features_logreg": [
+    [
+      "Age group",
+      0.0555
+    ],
+    [
+      "Self-rated general health",
+      0.0425
+    ],
+    [
+      "High blood pressure",
+      0.0205
+    ],
+    [
+      "Body mass index",
+      0.0203
+    ],
+    [
+      "Cholesterol checked in 5 years",
+      0.0119
+    ]
+  ],
+  "same_top3": false,
+  "or_high_bp": [
+    2.11,
+    2.06,
+    2.17
+  ],
+  "or_bmi_per5": [
+    1.35,
+    1.33,
+    1.36
+  ],
+  "or_poor_health": [
+    5.65,
+    5.25,
+    6.08
+  ],
+  "or_age_70_74": [
+    8.75,
+    7.65,
+    10.01
+  ],
+  "or_income_200k": [
+    0.64,
+    0.59,
+    0.69
+  ],
+  "or_heavy_drinking": [
+    0.48,
+    0.45,
+    0.51
+  ],
+  "or_high_chol": [
+    1.67,
+    1.63,
+    1.71
+  ],
+  "recall_overall": 0.849,
+  "recall_by_age": {
+    "18–44": 0.393,
+    "45–64": 0.855,
+    "65 and older": 0.906
+  },
+  "auc_by_age": {
+    "18–44": 0.825,
+    "45–64": 0.81,
+    "65 and older": 0.746
+  },
+  "recall_by_sex": {
+    "Male": 0.866,
+    "Female": 0.832
+  },
+  "recall_by_race": {
+    "White": 0.853,
+    "Hispanic": 0.83,
+    "Black": 0.872,
+    "Other race": 0.798,
+    "Multiracial": 0.803
+  },
+  "auc_range_race": [
+    0.8,
+    0.857
+  ],
+  "n_caught": 10149,
+  "n_missed": 1808,
+  "missed_vs_caught_pct": {
+    "Aged under 45": [
+      30.2,
+      3.4
+    ],
+    "High blood pressure": [
+      28.3,
+      81.0
+    ],
+    "Obese (BMI 30 or more)": [
+      27.9,
+      56.8
+    ],
+    "Fair or poor self-rated health": [
+      11.5,
+      46.0
+    ]
+  }
+}

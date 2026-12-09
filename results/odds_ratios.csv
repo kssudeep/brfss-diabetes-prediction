@@ -1,0 +1,60 @@
+term,label,group,coef,se,odds_ratio,or_lo,or_hi
+num__bmi,"BMI, per 5 kg/m²",Body and health days,0.3708,0.0062,1.3464,1.3333,1.3596
+num__phys_hlth_days,"Poor physical-health days, per 10",Body and health days,-0.0189,0.0065,0.9786,0.9644,0.9931
+num__ment_hlth_days,"Poor mental-health days, per 10",Body and health days,-0.023,0.0064,0.9725,0.9578,0.9874
+num_missing__missingindicator_bmi,,,0.1973,0.0235,1.2181,1.1633,1.2756
+num_missing__missingindicator_phys_hlth_days,,,-0.0113,0.0345,0.9888,0.9241,1.0579
+num_missing__missingindicator_ment_hlth_days,,,-0.0488,0.0424,0.9524,0.8764,1.0349
+cat__high_bp_-1.0,,,0.4253,0.0872,1.53,1.2895,1.8154
+cat__high_bp_1.0,High blood pressure,Health conditions,0.7482,0.013,2.1132,2.0602,2.1676
+cat__high_chol_-1.0,,,0.3249,0.0487,1.3839,1.2578,1.5225
+cat__high_chol_1.0,High cholesterol,Health conditions,0.5108,0.0125,1.6666,1.6263,1.7079
+cat__chol_check_5yr_-1.0,,,0.7708,0.052,2.1616,1.952,2.3936
+cat__chol_check_5yr_1.0,Cholesterol checked in 5 years,Access and other,1.2327,0.0493,3.4303,3.1143,3.7785
+cat__smoking_-1.0,,,0.0235,0.0473,1.0238,0.9332,1.1233
+cat__smoking_1.0,Former smoker,Behaviour,-0.0476,0.0135,0.9535,0.9287,0.9791
+cat__smoking_2.0,Current smoker,Behaviour,-0.1845,0.021,0.8315,0.7981,0.8664
+cat__phys_active_-1.0,,,-0.1368,0.0994,0.8721,0.7178,1.0597
+cat__phys_active_1.0,Physically active,Behaviour,-0.2287,0.0133,0.7956,0.7751,0.8166
+cat__heavy_drinker_-1.0,,,-0.1899,0.0343,0.8271,0.7733,0.8846
+cat__heavy_drinker_1.0,Heavy drinking,Behaviour,-0.7327,0.0347,0.4806,0.449,0.5145
+cat__heart_disease_-1.0,,,0.2027,0.0484,1.2247,1.1139,1.3465
+cat__heart_disease_1.0,Coronary heart disease,Health conditions,0.2884,0.0202,1.3343,1.2825,1.3881
+cat__stroke_-1.0,,,-0.0748,0.0944,0.928,0.7711,1.1167
+cat__stroke_1.0,Stroke,Health conditions,0.2696,0.0232,1.3094,1.2513,1.3702
+cat__diff_walk_-1.0,,,0.0517,0.0486,1.0531,0.9573,1.1584
+cat__diff_walk_1.0,Difficulty walking,Health conditions,0.1884,0.0158,1.2073,1.1704,1.2453
+cat__gen_health_-1.0,,,1.3908,0.1002,4.0181,3.3018,4.8899
+cat__gen_health_2.0,Very good,Self-rated health (vs excellent),0.5378,0.0283,1.7123,1.6198,1.8101
+cat__gen_health_3.0,Good,Self-rated health (vs excellent),1.1533,0.0277,3.1687,3.001,3.3458
+cat__gen_health_4.0,Fair,Self-rated health (vs excellent),1.5513,0.0304,4.7174,4.4443,5.0072
+cat__gen_health_5.0,Poor,Self-rated health (vs excellent),1.7312,0.0377,5.6477,5.2455,6.0807
+cat__age_group_-1.0,,,1.7845,0.0796,5.9565,5.0958,6.9626
+cat__age_group_2.0,25–29,Age (vs 18–24),0.1579,0.0914,1.1711,0.9791,1.4008
+cat__age_group_3.0,30–34,Age (vs 18–24),0.5036,0.081,1.6547,1.4119,1.9392
+cat__age_group_4.0,35–39,Age (vs 18–24),0.9291,0.0752,2.5322,2.1854,2.9341
+cat__age_group_5.0,40–44,Age (vs 18–24),1.1962,0.0725,3.3074,2.8695,3.8122
+cat__age_group_6.0,45–49,Age (vs 18–24),1.5786,0.071,4.848,4.2181,5.5721
+cat__age_group_7.0,50–54,Age (vs 18–24),1.76,0.0698,5.8124,5.069,6.6649
+cat__age_group_8.0,55–59,Age (vs 18–24),1.9159,0.0692,6.7929,5.9316,7.7793
+cat__age_group_9.0,60–64,Age (vs 18–24),2.0372,0.0688,7.6688,6.7018,8.7753
+cat__age_group_10.0,65–69,Age (vs 18–24),2.1235,0.0686,8.3607,7.3087,9.5641
+cat__age_group_11.0,70–74,Age (vs 18–24),2.1692,0.0688,8.7515,7.6475,10.0148
+cat__age_group_12.0,75–79,Age (vs 18–24),2.2411,0.0694,9.4039,8.2086,10.7733
+cat__age_group_13.0,80+,Age (vs 18–24),2.032,0.0696,7.6296,6.657,8.7443
+cat__female_1.0,Female (vs male),Access and other,-0.275,0.0121,0.7596,0.7417,0.7778
+cat__income_-1.0,,,-0.1812,0.0286,0.8343,0.7888,0.8823
+cat__income_2.0,$15–25k,Household income (vs <$15k),-0.0226,0.031,0.9777,0.9201,1.0389
+cat__income_3.0,$25–35k,Household income (vs <$15k),-0.0517,0.0305,0.9496,0.8944,1.0081
+cat__income_4.0,$35–50k,Household income (vs <$15k),-0.1061,0.0302,0.8994,0.8477,0.9542
+cat__income_5.0,$50–100k,Household income (vs <$15k),-0.1997,0.0283,0.819,0.7748,0.8658
+cat__income_6.0,$100–200k,Household income (vs <$15k),-0.3021,0.0309,0.7393,0.6958,0.7855
+cat__income_7.0,$200k+,Household income (vs <$15k),-0.4518,0.0414,0.6365,0.5869,0.6902
+cat__education_-1.0,,,-0.3297,0.086,0.7192,0.6076,0.8512
+cat__education_2.0,High-school graduate,Education (vs no diploma),-0.2129,0.025,0.8083,0.7697,0.8488
+cat__education_3.0,Some college,Education (vs no diploma),-0.2088,0.0253,0.8116,0.7724,0.8528
+cat__education_4.0,College graduate,Education (vs no diploma),-0.3716,0.0257,0.6897,0.6558,0.7253
+cat__has_insurance_-1.0,,,0.0882,0.0454,1.0922,0.9992,1.1939
+cat__has_insurance_1.0,Has health insurance,Access and other,0.0773,0.0353,1.0804,1.0082,1.1577
+cat__cost_barrier_-1.0,,,-0.0824,0.1012,0.9209,0.7552,1.1228
+cat__cost_barrier_1.0,Couldn't afford a doctor,Access and other,0.0221,0.0237,1.0223,0.976,1.0708

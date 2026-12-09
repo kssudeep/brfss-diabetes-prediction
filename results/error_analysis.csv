@@ -1,0 +1,13 @@
+trait,caught_pct,missed_pct,gap_pts
+Aged 65 or older,62.5,36.85,25.65
+Aged under 45,3.42,30.18,-26.76
+Obese (BMI 30 or more),56.8,27.9,28.9
+High blood pressure,80.97,28.25,52.72
+High cholesterol,68.94,35.56,33.38
+Fair or poor self-rated health,46.03,11.5,34.53
+Difficulty walking,40.35,8.34,32.01
+Coronary heart disease,15.66,1.89,13.77
+Physically active,55.93,80.22,-24.29
+Female,49.96,56.47,-6.52
+Household income $100k or more,14.88,34.03,-19.15
+College graduate,29.84,47.27,-17.44
