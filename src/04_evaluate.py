@@ -63,7 +63,8 @@ def oof_predictions(names, X, y, refresh):
     path = RES / "oof_train_predictions.parquet"
     if path.exists() and not refresh:
         cached = pd.read_parquet(path)
-        if len(cached) == len(y) and all(f"p_{n}" in cached for n in names):
+        newer_model = any((RES / "models" / f"{n}.joblib").stat().st_mtime > path.stat().st_mtime for n in names)
+        if len(cached) == len(y) and all(f"p_{n}" in cached for n in names) and not newer_model:
             return cached
     cv = StratifiedKFold(n_splits=train.N_FOLDS, shuffle=True, random_state=train.SEED)
     out = pd.DataFrame({"row": X.index.to_numpy(), "diabetes": y.to_numpy()})
