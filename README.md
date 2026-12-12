@@ -5,6 +5,8 @@ CDC's 2023 Behavioral Risk Factor Surveillance System (BRFSS) survey. The data c
 raw CDC file (433,323 respondents) and are cleaned here, not taken from a pre-processed extract.
 Everything below is rebuilt by one script from that file.
 
+The full write-up is in [report/AAI6600_Final_Report.pdf](report/AAI6600_Final_Report.pdf) (15 pages, APA style).
+
 ## Results
 
 Scores are on a held-out test set of 86,468 respondents (13.8% with diabetes). The test set was not
@@ -142,5 +144,6 @@ requirements.txt    pinned package versions
 src/                one script per step, plus plot_style.py (shared figure style)
 figures/            figures 1-13 and draft APA captions
 results/            every table behind the figures and text
+report/             the final report (PDF)
 data/raw/           the CDC file goes here (not committed)
 ```
